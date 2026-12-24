@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="盧廣仲 Crowd Lu 非官方歌迷誌，探索《100種生活》、《魚仔》等代表作品、音樂歷程、富士山四季與台灣散步路線，建立個人收藏。" />
+  <meta name="theme-color" content="#F6F3EC" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="廣仲歌迷誌" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta property="og:title" content="晨光與茶席｜盧廣仲 Crowd Lu 非官方歌迷誌" />
+  <meta property="og:description" content="以日系編輯美學探索盧廣仲的音樂、四季旅行與歌迷收藏。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/images/coast.png" />
+  <title>晨光與茶席｜盧廣仲 Crowd Lu 非官方歌迷誌</title>
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script>
+    /* 避免載入時深淺色閃爍 */
+    (function () {
+      try {
+        var pref = localStorage.getItem('crowdlu_theme_v1') || 'auto';
+        var dark = pref === 'dark' || (pref === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- 頂部導覽列（電腦與平板橫向完整顯示，手機精簡） -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#home" class="brand" id="brand-home-link" aria-label="返回首頁：晨光與茶席 盧廣仲非官方歌迷誌">
+        <span class="brand-mark" aria-hidden="true">
+        </span>
+        <span class="brand-text">
+          <strong>晨光與茶席</strong>
+          <small>CROWD LU FAN JOURNAL</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主導覽選單">
+        <a href="#home" data-route="home" id="dnav-home">首頁</a>
+        <a href="#music" data-route="music" id="dnav-music">音樂作品</a>
+        <a href="#travel" data-route="travel" id="dnav-travel">旅遊探索</a>
+        <a href="#community" data-route="community" id="dnav-community">歌迷交流</a>
+        <a href="#collection" data-route="collection" id="dnav-collection">
+          個人收藏
+          <span class="nav-count" id="desktop-fav-count" hidden>0</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-open-search" aria-label="開啟全站搜尋 (快捷鍵 Cmd/Ctrl + K)" title="搜尋 (Ctrl/Cmd + K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="btn-toggle-theme" aria-label="切換深色或淺色模式" title="切換主題模式">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.8 6.8 0 0 0 9.8 9.8Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="install-chip" id="btn-install-header" aria-label="安裝至手機或電腦主畫面" title="安裝為 App">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12"/>
+            <path d="m7 10 5 5 5-5"/>
+            <path d="M5 20h14"/>
+          </svg>
+          <span>安裝 App</span>
+        </button>
+      </div>
+    </div>
+    <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- 主要動態頁面容器 -->
+  <main id="main-content" class="main-content" tabindex="-1">
+    <div id="view-root" class="view-root"><p class="container" style="padding-top:32px">正在載入網站…</p></div><noscript><p class="container">請啟用 JavaScript 以使用網站功能。</p></noscript>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-emblem" aria-hidden="true">晨</div>
+        <p class="footer-title">晨光與茶席 <span>Crowd Lu</span></p>
+        <p class="footer-desc">
+          以日系編輯美學記錄盧廣仲的音樂、生活與旅途。<strong>網頁設計課程作品・非官方歌迷誌</strong>，不代表藝人或經紀公司。作品與圖片權利屬原權利人。
+        </p>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <h3>頁面導覽</h3>
+          <ul>
+            <li><a href="#home">首頁總覽</a></li>
+            <li><a href="#music">音樂作品</a></li>
+            <li><a href="#travel">旅遊探索</a></li>
+            <li><a href="#community">歌迷交流</a></li>
+            <li><a href="#collection">個人收藏</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>官方連結（外部）</h3>
+          <ul>
+            <li><a href="https://www.instagram.com/captain.lu/" target="_blank" rel="noopener noreferrer">Instagram @captain.lu ↗</a></li>
+            <li><a href="https://www.facebook.com/Captain.Lu/" target="_blank" rel="noopener noreferrer">Facebook Captain.Lu ↗</a></li>
+            <li><a href="https://x.com/hiposition" target="_blank" rel="noopener noreferrer">X @hiposition ↗</a></li>
+            <li><a href="https://www.team-ear.com/artists_detail.php?id=7" target="_blank" rel="noopener noreferrer">添翼創越工作室 ↗</a></li>
+            <li><a href="https://www.universal-music.co.jp/crowd-lu/" target="_blank" rel="noopener noreferrer">Universal Music Japan ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 晨光與茶席 · 非官方歌迷誌 · 網頁設計課程作品｜a115510348</p>
+      <button type="button" class="btn-text" id="btn-footer-backtop">返回頂端 ↑</button>
+    </div>
+  </footer>
+
+  <!-- 手機底部導覽列 -->
+  <nav class="bottom-nav" aria-label="手機底部導覽列">
+    <a href="#home" data-route="home" id="bnav-home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z"/>
+      </svg>
+      <span>首頁</span>
+    </a>
+    <a href="#music" data-route="music" id="bnav-music">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M9 18V5l12-2v13"/>
+        <circle cx="6" cy="18" r="3"/>
+        <circle cx="18" cy="16" r="3"/>
+      </svg>
+      <span>音樂</span>
+    </a>
+    <a href="#travel" data-route="travel" id="bnav-travel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m3 20 7.2-13.5a2 2 0 0 1 3.6 0L21 20Z"/>
+        <path d="m8.2 13.5 2.4 1.6 2.9-2 2.4 1.4"/>
+      </svg>
+      <span>旅遊</span>
+      <span class="bnav-dot" id="mobile-cart-dot" hidden></span>
+    </a>
+    <a href="#community" data-route="community" id="bnav-community">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+      <span>交流</span>
+    </a>
+    <a href="#collection" data-route="collection" id="bnav-collection">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+      </svg>
+      <span>收藏</span>
+      <span class="bnav-badge" id="mobile-fav-badge" hidden>0</span>
+    </a>
+  </nav>
+
+  <!-- 全域搜尋視窗 -->
+  <div class="overlay" id="search-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="overlay-backdrop" data-close-overlay="search-overlay"></div>
+    <div class="search-sheet">
+      <div class="search-head">
+        <span class="sr-only" id="search-title">全站搜尋</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+        <input type="search" id="global-search-input" placeholder="搜尋專輯、歌曲、富士山行程、台灣景點或歌迷留言…" autocomplete="off" />
+        <button type="button" class="search-close" id="btn-close-search" aria-label="關閉搜尋">Esc</button>
+      </div>
+      <div class="search-tags" id="search-quick-tags">
+        <button type="button" data-search-tag="傷心早餐店">傷心早餐店</button>
+        <button type="button" data-search-tag="早安">早安，晨之美！</button>
+        <button type="button" data-search-tag="刻在我心底">刻在我心底的名字</button>
+        <button type="button" data-search-tag="河口湖">河口湖</button>
+        <button type="button" data-search-tag="台南">台南仁德</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- 通用詳情彈窗（音樂詳情／行程預約／PWA iOS 指引／確認視窗） -->
+  <div class="overlay" id="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="overlay-backdrop" data-close-overlay="modal-overlay"></div>
+    <div class="modal-panel" id="modal-panel">
+      <button type="button" class="modal-close" id="btn-close-modal" aria-label="關閉視窗">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 浮動 Toast 通知 -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- 返回頂端浮動鈕（桌機與捲動後顯示） -->
+  <button type="button" class="fab-top" id="fab-top" hidden aria-label="返回頂端" title="返回頂端">↑</button>
+
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/storage.js"></script>
+  <script defer src="./js/app.js"></script>
+</body>
+</html>
