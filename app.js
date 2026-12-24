@@ -221,7 +221,7 @@ function renderHome() {
 
   viewRoot.innerHTML = `
     <section class="coast">
-      <img class="panorama" src="./coast.png" alt="海邊早餐桌旁的木吉他、收音機與遠方小鎮插畫" fetchpriority="high">
+      <img class="panorama" src="./sunset-live.webp" alt="盧廣仲戴著黑框眼鏡，在夕陽下彈木吉他演唱的插畫" fetchpriority="high">
       <div class="container coast-type">
         <p class="issue">非官方歌迷誌</p>
         <h1>盧廣仲<span lang="en">Crowd Lu</span></h1>

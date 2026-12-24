@@ -1,7 +1,7 @@
 /* 僅管理本專案範圍內的資源，避免影響同網域的舊網站。 */
 const scope = new URL(self.registration.scope);
 const prefix = 'crowd-lu-archive:' + scope.pathname + ':';
-const CACHE_NAME = prefix + 'v9-flat';
+const CACHE_NAME = prefix + 'v10-sunset';
 const PRECACHE = [
   './', './index.html', './manifest.webmanifest', './styles.css',
   './data.js', './storage.js', './app.js',
@@ -16,7 +16,7 @@ const PRECACHE = [
   './record-morning-beauty.png',
   './record-life-100.png',
   './record-adult-live.jpg',
-  './coast.png', './album-breakfast.jpg',
+  './sunset-live.webp', './album-breakfast.jpg',
   './album-life100.jpg', './album-folk.jpg',
   './album-guitar.jpg', './album-tainan.jpg',
   './album-cinema.jpg', './album-healism.jpg',
