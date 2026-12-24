@@ -223,9 +223,8 @@ function renderHome() {
     <section class="coast">
       <img class="panorama" src="./sunset-live.webp" alt="盧廣仲戴著黑框眼鏡，在夕陽下彈木吉他演唱的插畫" fetchpriority="high">
       <div class="container coast-type">
-        <p class="issue">非官方歌迷誌</p>
         <h1>盧廣仲<span lang="en">Crowd Lu</span></h1>
-        <p class="tagline">從一頓早餐，聽見一百種生活。</p>
+        <p class="tagline">從一頓早餐，<br>聽見<strong>一百種生活</strong>。</p>
         <button type="button" data-go="music" class="listen">探索音樂作品 <span aria-hidden="true">↗</span></button>
       </div>
     </section>
