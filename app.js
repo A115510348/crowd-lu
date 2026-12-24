@@ -221,7 +221,7 @@ function renderHome() {
 
   viewRoot.innerHTML = `
     <section class="coast">
-      <img class="panorama" src="./assets/images/coast.png" alt="海邊早餐桌旁的木吉他、收音機與遠方小鎮插畫" fetchpriority="high">
+      <img class="panorama" src="./coast.png" alt="海邊早餐桌旁的木吉他、收音機與遠方小鎮插畫" fetchpriority="high">
       <div class="container coast-type">
         <p class="issue">非官方歌迷誌</p>
         <h1>盧廣仲<span lang="en">Crowd Lu</span></h1>
@@ -238,8 +238,8 @@ function renderHome() {
       </div>
     </section>
     <section class="container feature-pair">
-       <button type="button" data-go="travel"><img src="./assets/images/fuji-spring.jpg" alt="" loading="lazy"><span>跟著歌聲去旅行<small>富士山四季與台灣散步路線　→</small></span></button>
-       <button type="button" data-action="open-work" data-id="heartbreakfast"><img src="./assets/images/record-heartbreakfast.png" alt="" loading="lazy"><span>傷心早餐店<small>走進盧廣仲的翻唱專輯　→</small></span></button>
+       <button type="button" data-go="travel"><img src="./fuji-spring.jpg" alt="" loading="lazy"><span>跟著歌聲去旅行<small>富士山四季與台灣散步路線　→</small></span></button>
+       <button type="button" data-action="open-work" data-id="heartbreakfast"><img src="./record-heartbreakfast.png" alt="" loading="lazy"><span>傷心早餐店<small>走進盧廣仲的翻唱專輯　→</small></span></button>
     </section>
     <section class="section-block container">
       <div class="profile-grid">

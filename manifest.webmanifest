@@ -12,19 +12,19 @@
   "categories": ["music", "travel", "entertainment"],
   "icons": [
     {
-      "src": "./assets/icons/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/icons/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/icons/icon-maskable-512.png",
+      "src": "./icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -35,19 +35,19 @@
       "name": "音樂作品",
       "short_name": "音樂",
       "url": "./#music",
-      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "旅遊探索",
       "short_name": "旅遊",
       "url": "./#travel",
-      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "個人收藏",
       "short_name": "收藏",
       "url": "./#collection",
-      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192" }]
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
     }
   ]
 }
