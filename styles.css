@@ -2639,3 +2639,64 @@ body { background: radial-gradient(ellipse 72% 30rem at 85% 8rem,var(--page-glow
 }
 .desktop-nav a.active::after{display:none}
 @media(min-width:761px) and (max-width:1050px){.coast:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff4dc 0%,#fff4dce8 27%,transparent 52%)}.coast h1{font-size:7.3vw}.tagline{font-size:15px}}
+
+/* V6 — 品牌標頭：唱片徽記、清爽雜誌字標與統一工具列 */
+.site-header {
+  background: var(--bg-glass);
+  border-bottom-color: color-mix(in srgb,var(--ink) 12%,transparent);
+}
+.header-inner.container { gap: 14px; }
+.brand { gap: 10px; }
+.brand .brand-mark {
+  width: 35px; height: 35px; position: relative;
+  transform: none;
+  border: 0;
+  background: radial-gradient(circle at 50% 50%, #fff4dd 0 1.5px, #dc794d 1.6px 5.8px, transparent 6px),
+    repeating-radial-gradient(circle at 50% 50%,#18394a 0 2.7px,#315160 2.8px 3.2px);
+  box-shadow: inset 0 0 0 1px #315160, 0 2px 4px #11293315;
+}
+[data-theme="dark"] .brand .brand-mark { box-shadow: inset 0 0 0 1px #7d988f, 0 2px 4px #0002; }
+.brand-text { line-height: 1.2; }
+.brand-text strong {
+  font-family: var(--font-serif);
+  font-size: 19px; font-weight: 700; letter-spacing: .065em;
+}
+.brand-text small {
+  font: 500 9px/1.35 var(--font-sans);
+  letter-spacing: .095em; margin-top: 4px;
+}
+.header-actions { gap: 4px; }
+.header-actions .icon-btn,
+.header-actions .install-chip {
+  border: 0; border-radius: 10px; min-width: 44px; height: 44px;
+  box-shadow: none; color: var(--ink); background: transparent;
+}
+.header-actions .icon-btn { width: 44px; }
+.header-actions .icon-btn svg,
+.header-actions .install-chip svg { width: 20px; height: 20px; stroke-width: 1.6; }
+.header-actions .install-chip {
+  background: #f3e0d1; color: #933d23; padding-inline: 12px; font-weight: 600;
+}
+[data-theme="dark"] .header-actions .install-chip { background: #49382e; color: #ffd0b5; }
+.header-actions .icon-btn:hover { background: var(--bg-tint); color: var(--ink); transform: none; }
+.header-actions .install-chip:hover { background: #ecd0be; color: #753019; transform: none; }
+[data-theme="dark"] .header-actions .install-chip:hover { background: #624638; color: #ffe3d2; }
+@media(max-width:1024px) {
+  .header-actions .install-chip { width:44px; padding:0; justify-content:center; }
+}
+@media(max-width:767.98px) {
+  :root { --header-h:62px; }
+  .header-inner.container { padding-inline: 16px; gap: 8px; }
+  .brand { gap: 8px; }
+  .brand .brand-mark { width: 29px; height: 29px; }
+  .brand-text strong { font-size:16px; letter-spacing:.045em; }
+  .brand-text small { font-size:8px; letter-spacing:.055em; margin-top:3px; }
+  .header-actions { gap:1px; }
+  .header-actions .icon-btn,.header-actions .install-chip { width:44px; min-width:44px; height:44px; }
+  .header-actions .icon-btn svg,.header-actions .install-chip svg { width:19px; height:19px; }
+}
+@media(max-width:350px) {
+  .header-inner.container { padding-inline: 12px; gap: 5px; }
+  .brand { gap: 6px; }
+  .brand-text strong { font-size:15px; }
+}
