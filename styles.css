@@ -2592,11 +2592,11 @@ body { background: radial-gradient(ellipse 72% 30rem at 85% 8rem,var(--page-glow
 .desktop-nav a,.desktop-nav a.active{font-size:15px;font-weight:600;color:var(--ink);background:none;padding:10px 8px}
 .desktop-nav a.active{box-shadow:inset 0 -3px #ec6b35;border-radius:0}
 .header-actions .install-chip{background:var(--ink);color:var(--bg)}
-.coast{position:relative;isolation:isolate;background:#ffead0;overflow:hidden;display:grid;align-items:center;min-height:max(410px,40vw);color:#103854}
+.coast{position:relative;isolation:isolate;background:#dff3ff;overflow:hidden;display:grid;align-items:center;min-height:max(410px,40vw);color:#103854}
 .panorama{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:48% 10%;z-index:-2}
 .coast-type{padding-block:44px}
 .coast h1{margin:0;font:900 clamp(74px,7.7vw,130px)/1.09 var(--font-serif);letter-spacing:.045em;color:#103854}
-.coast h1 span{display:block;color:#c94b20;font:italic 600 clamp(42px,4.3vw,80px)/1.1 var(--font-latin);letter-spacing:-.03em;margin:4px 0 0 2px}
+.coast h1 span{display:block;color:#096497;font:italic 600 clamp(42px,4.3vw,80px)/1.1 var(--font-latin);letter-spacing:-.03em;margin:4px 0 0 2px}
 .coast .tagline {
   margin:clamp(14px,1.45vw,26px) 0 clamp(20px,1.8vw,32px);
   font:600 clamp(17px,1.42vw,26px)/1.68 var(--font-serif);
@@ -2605,11 +2605,11 @@ body { background: radial-gradient(ellipse 72% 30rem at 85% 8rem,var(--page-glow
 .coast .tagline strong {
   display:inline-block; position:relative; isolation:isolate;
   margin-left:.15em; font-size:1.24em; line-height:1.38;
-  font-weight:700; color:#a83816; letter-spacing:.055em;
+  font-weight:700; color:#075788; letter-spacing:.055em;
 }
 .coast .tagline strong::after {
   content:""; position:absolute; inset:auto -.12em .03em -.1em;
-  height:.28em; z-index:-1; background:#ffb648a8;
+  height:.28em; z-index:-1; background:#ffda43cd;
   transform:rotate(-2deg); border-radius:80% 15% 70% 20%;
 }
 .coast h1 span { transform:rotate(-3deg); transform-origin:left center; width:fit-content; }
@@ -2650,13 +2650,13 @@ body { background: radial-gradient(ellipse 72% 30rem at 85% 8rem,var(--page-glow
 :root{--header-h:64px}
 .brand .brand-mark{width:31px;height:31px}.brand-text strong{font-size:16px}.brand-text small{font-size:8px}
 .coast{display:block;min-height:0;padding-bottom:72vw}
-.coast-type{padding-block:28px 0}.panorama{height:76vw;top:auto;object-position:90% center;mask-image:linear-gradient(transparent,#000 8%)}
+.coast-type{padding-block:28px 0}.panorama{height:76vw;top:auto;object-position:88% center;mask-image:linear-gradient(transparent,#000 8%)}
 .listen{padding:9px 20px;font-size:14px}
 .sleeves{gap:20px 14px}.sleeves button{display:block}.jacket{width:95%}.song-name small{margin:12px 0 3px;font-size:13px}.shelf-head h2{font-size:21px}.shelf-head button{font-size:13px;white-space:nowrap}
 .feature-pair{grid-template-columns:1fr;margin-top:32px;gap:14px}.feature-pair button{min-height:195px;padding:20px}.feature-pair span{font-size:24px}.feature-pair small{font-size:14px}
 }
 .desktop-nav a.active::after{display:none}
-@media(min-width:761px) and (max-width:1050px){.coast:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#ffead0 0%,#ffead0e8 29%,transparent 49%)}.coast h1{font-size:7.3vw}}
+@media(min-width:761px) and (max-width:1050px){.coast:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#dff3ff 0%,#dff3ffe8 29%,transparent 49%)}.coast h1{font-size:7.3vw}}
 
 /* V6 — 品牌標頭：唱片徽記、清爽雜誌字標與統一工具列 */
 .site-header {
@@ -2717,4 +2717,40 @@ body { background: radial-gradient(ellipse 72% 30rem at 85% 8rem,var(--page-glow
   .header-inner.container { padding-inline: 12px; gap: 5px; }
   .brand { gap: 6px; }
   .brand-text strong { font-size:15px; }
+}
+
+/* 晴天音樂節 */
+.festival-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.festival-actions .listen,.record-ticket{height:50px;font:600 15px/1.2 var(--font-sans);padding:0 20px;gap:12px}
+.record-ticket{
+  display:inline-flex;align-items:center;position:relative;
+  color:#113955;background:#ffdf58;border-radius:5px;
+  transform:rotate(-3deg);transition:transform .2s,background .2s;
+  -webkit-mask:radial-gradient(circle at left,transparent 4px,#000 4.5px) left/51% 100% no-repeat,radial-gradient(circle at right,transparent 4px,#000 4.5px) right/51% 100% no-repeat;
+  mask:radial-gradient(circle at left,transparent 4px,#000 4.5px) left/51% 100% no-repeat,radial-gradient(circle at right,transparent 4px,#000 4.5px) right/51% 100% no-repeat;
+}
+.record-ticket i{width:19px;height:19px;border-radius:50%;background:radial-gradient(circle,#123852 10%,#fff4c4 11% 30%,#123852 31% 51%,#407393 52% 58%,#123852 59%)}
+.record-ticket i::after{content:"";position:absolute;left:45px;top:0;bottom:0;border-right:1px dashed #12385266}
+.record-ticket:is(:hover,:focus-visible){transform:rotate(0);background:#ffea83;box-shadow:inset 0 0 0 2px #123852}
+.record-ticket:active{transform:scale(.96)}
+.sleeves button:nth-child(1){--label:#fdbe27}
+.sleeves button:nth-child(2){--label:#48dbbe}
+.sleeves button:nth-child(3){--label:#ff8894}
+.sleeves button:nth-child(4){--label:#ada3ff}
+.sleeves .jacket i{background:radial-gradient(circle,#fff 0 3%,var(--label) 4% 24%,transparent 25%),repeating-radial-gradient(#17212d 0 2px,#39404b 2px 3px)}
+.sleeves button:is(:hover,:focus-visible) i {transform:translateX(12%) rotate(60deg)}
+@media(max-width:1050px){
+ .festival-actions{gap:10px}
+ .festival-actions .listen,.record-ticket{height:44px;padding:0 14px;font-size:14px;gap:10px}
+ .record-ticket i::after{left:38px}
+}
+@media(max-width:760px){
+ .coast{background:linear-gradient(#edfaff,#bfe7ff 47%,#bfe7ff)}
+ .coast-type{padding-top:24px}
+ .festival-actions{gap:14px}
+}
+@media(max-width:360px){
+ .festival-actions{gap:8px}
+ .festival-actions .listen,.record-ticket{font-size:13px;padding-inline:12px}
+ .record-ticket i::after{left:36px}
 }

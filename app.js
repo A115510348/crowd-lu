@@ -80,6 +80,17 @@ function todayStr() {
   return `${y}-${m}-${day}`;
 }
 
+const recordBag = [];
+let lastRecordId;
+function drawRecord() {
+  if (!recordBag.length) recordBag.push(...MUSIC_WORKS.map(w => w.id));
+  const choices = recordBag.length > 1 ? recordBag.filter(id => id !== lastRecordId) : recordBag;
+  const chosen = choices[Math.floor(Math.random() * choices.length)];
+  recordBag.splice(recordBag.indexOf(chosen), 1);
+  lastRecordId = chosen;
+  openWorkModal(chosen);
+}
+
 function getWorkById(id) {
   return MUSIC_WORKS.find((w) => w.id === id);
 }
@@ -221,11 +232,13 @@ function renderHome() {
 
   viewRoot.innerHTML = `
     <section class="coast">
-      <img class="panorama" src="./sunset-live.webp" alt="盧廣仲戴著黑框眼鏡，在夕陽下彈木吉他演唱的插畫" fetchpriority="high">
+      <img class="panorama" src="./sunny-live.webp" alt="盧廣仲戴著黑框眼鏡，在晴朗的草地音樂節上笑著彈木吉他的插畫" fetchpriority="high">
       <div class="container coast-type">
         <h1>盧廣仲<span lang="en">Crowd Lu</span></h1>
         <p class="tagline">從一頓早餐，<br>聽見<strong>一百種生活</strong>。</p>
-        <button type="button" data-go="music" class="listen">探索音樂作品 <span aria-hidden="true">↗</span></button>
+        <div class="festival-actions"><button type="button" data-go="music" class="listen">探索音樂作品 <span aria-hidden="true">↗</span></button>
+          <button type="button" class="record-ticket" data-action="draw-record" aria-label="抽張唱片，隨機查看一件音樂作品"><i aria-hidden="true"></i>抽張唱片</button>
+        </div>
       </div>
     </section>
     <section class="container shelf" aria-label="心情選歌">
@@ -1642,6 +1655,7 @@ document.addEventListener('click', (e) => {
   if (action === 'reset-music') { ui.musicQuery = ''; ui.musicCategory = '全部'; renderMusic(); document.getElementById('music-query')?.focus(); }
   else if (action === 'toggle-fav-music') toggleFavMusic(id);
   else if (action === 'toggle-fav-travel') toggleFavTravel(id);
+  else if (action === 'draw-record') drawRecord();
   else if (action === 'open-work') openWorkModal(id);
   else if (action === 'open-tour') openTourModal(id);
   else if (action === 'like-post') {
