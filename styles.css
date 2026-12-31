@@ -2754,3 +2754,44 @@ body { background: radial-gradient(ellipse 72% 30rem at 85% 8rem,var(--page-glow
  .festival-actions .listen,.record-ticket{font-size:13px;padding-inline:12px}
  .record-ticket i::after{left:36px}
 }
+
+/* 安可場：共用頁尾 */
+.site-footer.encore{
+ --sky:#ccecff;--paper:#fffcf1;--stub:#ffe078;--type:#103653;--fine:#335971;
+ background:linear-gradient(180deg,var(--bg),var(--sky) 42%);
+ border:0;color:var(--type);padding:38px max(5vw,16px) 28px;margin-top:26px
+}
+[data-theme=dark] .site-footer.encore{--sky:#102c3d;--paper:#1c4152;--type:#fff9e6;--fine:#c6dfeb;--stub:#ffda66}
+.pass,.pass-credit{max-width:1120px;margin:auto}
+.pass{display:grid;grid-template-columns:38% 1fr;background:var(--paper);border-radius:18px;overflow:hidden;box-shadow:0 10px 32px #12355014;position:relative;
+ mask:radial-gradient(circle at 38% 0,transparent 10px,black 11px) top/100% 51% no-repeat,radial-gradient(circle at 38% 100%,transparent 10px,black 11px) bottom/100% 51% no-repeat}
+.pass-stub{background:var(--stub);color:#103653;border-right:2px dashed #133c5c59;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding:34px clamp(20px,3vw,48px)}
+.pass-name strong{display:block;font:700 clamp(24px,2.5vw,38px)/1.25 var(--font-serif);letter-spacing:.045em}
+.pass-name em{display:block;font:italic 600 29px/1.2 var(--font-latin);transform:rotate(-5deg);width:fit-content;color:#874021}
+.pass-code{font:600 12px/1.3 monospace;letter-spacing:.19em}
+.pass-code i{display:block;height:24px;width:112px;margin-bottom:5px;background:repeating-linear-gradient(90deg,#16364e 0 2px,transparent 2px 4px,#16364e 4px 5px,transparent 5px 7px,#16364e 7px 11px,transparent 11px 13px,#16364e 13px 14px,transparent 14px 17px)}
+.pass-record{position:absolute;z-index:-1;width:60%;aspect-ratio:1;right:-23%;bottom:-21%;border-radius:50%;background:radial-gradient(circle,#fff6cf 0 3%,#fc784b 3.5% 31%,transparent 31.5%),conic-gradient(transparent 10%,#6c9cc866 18%,transparent 29% 60%,#6c9cc866 68%,transparent 77%),repeating-radial-gradient(#10283e 0 3px,#335065 3px 4px)}
+.pass-links{display:grid;grid-template-columns:4fr 5fr;gap:20px;padding:28px clamp(22px,4vw,64px)}
+.pass-links h3{margin:0 0 9px;font:700 16px/1.5 var(--font-serif);letter-spacing:.08em}
+.pass-links h3:before{content:"";display:inline-block;width:10px;height:10px;background:#f77c4e;border-radius:50%;margin-right:9px}
+.pass-links div+div h3:before{background:#28b4ad}
+.pass-links ul{padding:0;margin:0;list-style:none}
+.encore .pass-links a{display:flex;align-items:center;min-height:34px;color:var(--type);font-size:14px;width:fit-content}
+.encore .pass-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.pass-credit{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-top:20px;color:var(--fine)}
+.pass-credit p{font-size:12px;line-height:1.8;margin:0}
+.pass-credit button{color:var(--type);flex:none;font-size:13px;font-weight:600;min-height:44px}
+.site-footer.encore :focus-visible{outline-color:var(--type)!important}
+@media(max-width:900px){
+ .site-footer.encore{padding-bottom:calc(var(--bottom-nav-h) + env(safe-area-inset-bottom) + 20px)}
+ .pass{display:block;mask:radial-gradient(circle at left 108px,transparent 8px,black 9px) left/51% 100% no-repeat,radial-gradient(circle at right 108px,transparent 8px,black 9px) right/51% 100% no-repeat}
+ .pass-stub{height:108px;flex-direction:row;align-items:center;justify-content:space-between;padding:14px 6%;border-right:none;border-bottom:2px dashed #133c5c59;gap:10px}
+ .pass-record{position:relative;flex:none;inset:auto;width:clamp(52px,16vw,78px)}
+ .pass-name{margin-right:auto}.pass-name strong{font-size:clamp(18px,5vw,25px)}.pass-name em{font-size:23px}
+ .pass-code{font-size:10px;letter-spacing:.1em}.pass-code i{width:78px}
+ .pass-links{padding:22px 7% 16px;gap:10px;grid-template-columns:42% 1fr}
+ .encore .pass-links a{min-height:40px}.pass-links h3{font-size:15px}
+ .pass-credit{flex-wrap:wrap;gap:2px;padding-top:14px}
+ .pass-credit button{margin-left:auto}
+}
+@media(max-width:360px){.pass-stub{padding-inline:12px;gap:7px}.pass-code i{width:66px}.pass-code{letter-spacing:0}.pass-links{padding-inline:16px}.encore .pass-links a{font-size:13px}}

@@ -1717,7 +1717,7 @@ window.addEventListener('scroll', () => {
   document.getElementById('reading-progress')?.style.setProperty('--reading-fill', `${max > 0 ? Math.min(100, y / max * 100) : 0}%`);
   document.getElementById('site-header')?.classList.toggle('scrolled', y > 24);
   const fab = document.getElementById('fab-top');
-  if (fab) fab.hidden = y < 380;
+  if (fab) fab.hidden = y < 380 || document.querySelector('.site-footer').getBoundingClientRect().top < window.innerHeight;
 }, { passive: true });
 
 window.addEventListener('keydown', (e) => {
